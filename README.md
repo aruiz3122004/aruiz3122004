@@ -61,7 +61,6 @@ Systems Engineer with a diploma in Software Technologies for Industry 4.0, focus
     <img src="https://cdn.simpleicons.org/rust/000000" width="34" height="34" alt="Rust" title="Rust" />
   </picture>&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" width="34" height="34" alt="Microsoft Azure" title="Microsoft Azure" />&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" width="38" height="38" alt="AWS" title="AWS" />&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original-wordmark.svg" width="42" height="42" alt="Go" title="Go" />&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="34" height="34" alt="Python" title="Python" />&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="34" height="34" alt="FastAPI" title="FastAPI" />&nbsp;&nbsp;&nbsp;&nbsp;
@@ -79,19 +78,19 @@ Systems Engineer with a diploma in Software Technologies for Industry 4.0, focus
 - **🛒 Arshop** — *Modern e-commerce web application simulating an online fashion store.*  
   [🔗 Repository](https://github.com/aruiz3122004/arshop) · [🌐 Live Site](https://arshop.arc03.online/)
 
-- **🎧 DjARC** — *Browser-based music player and audio web application built with Svelte.*  
+- **🎧 DjARC (Gradmix)** — *Browser-based music player and audio web application built with Svelte.*  
   [🔗 Repository](https://github.com/aruiz3122004/DjARC) · [🌐 Live Site](https://gradmix.arc03.online/)
 
 ---
 ### 🌐 Other projects 
-- **🏋️‍♂️ Fotomagic** — *A web application for buying and selling multimedia content. Designed for sports photographers.*  
+- **📷 Fotomagic** — *A web application for buying and selling multimedia content. Designed for sports photographers.*  
   [🔗 Repository](private) · [🌐 Live Site](https://fotomagic.arc03.online/)
 
-- **🏋️‍♂️ CoreNDT-Colombia** — *Corporate website for the company CoreNDT Colombia S.A.S., with built-in SEO. Created with Astro*  
+- **⚙ CoreNDT-Colombia** — *Corporate website for the company CoreNDT Colombia S.A.S., with built-in SEO. Created with Astro*  
   [🔗 Repository](private) · [🌐 Live Site](https://corendtcolombia.com.co/)
 
-- **🏋️‍♂️ GameBoy-Emulator (RustBoy)** — *Game Boy emulator, for the console released in 1989. Created with Rust. Project created to explore the capabilities of this programming language.*  
-  [🔗 Repository](private) 
+- **🎮 GameBoy-Emulator (RustBoy)** — *Game Boy emulator, for the console released in 1989. Created with Rust. Project created to explore the capabilities of this programming language.*  
+  [🔗 Repository](https://github.com/aruiz3122004/GameBoy-Emulator) 
 
 
 ### 🌐 Connect With Me
