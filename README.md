@@ -2,7 +2,7 @@
 <h3 align="center">Systems Engineer | Fullstack Software Developer</h3>
 
 <p align="center">
-  <img src="./Banner.jpg" alt="Andrés Ruiz - Software Developer" width="100%" />
+  <img src="./banner.jpg" alt="Andrés Ruiz - Software Developer" width="100%" />
 </p>
 
 ---
@@ -103,7 +103,6 @@ Systems Engineer with a diploma in Software Technologies for Industry 4.0, focus
 | **Cloudflare** | Cloud / Edge | `███░░░░░░░░░░░░░░░░░` | **15.6%** | 5 / 32 |
 | **Vercel** | Cloud / Hosting | `███░░░░░░░░░░░░░░░░░` | **15.6%** | 5 / 32 |
 | **SQLite** | Database | `███░░░░░░░░░░░░░░░░░` | **12.5%** | 4 / 32 |
-| **Svelte** | `██░░░░░░░░░░░░░░░░░░` | **10.8%** | 3 |
 | **Docker** | Containers / DevOps | `██░░░░░░░░░░░░░░░░░░` | **9.4%** | 3 / 32 |
 | **Svelte / SvelteKit** | Framework | `██░░░░░░░░░░░░░░░░░░` | **9.4%** | 3 / 32 |
 | **Next.js** | Framework | `██░░░░░░░░░░░░░░░░░░` | **9.4%** | 3 / 32 |
@@ -132,15 +131,14 @@ Systems Engineer with a diploma in Software Technologies for Industry 4.0, focus
 ---
 ### 🌐 Other projects 
 
-  [🔗 Repository](private) · [🌐 Live Site](https://fotomagic.arc03.online/)
-
   - **🎧 DjARC (Gradmix)** — *Browser-based music player and audio web application built with Svelte.*  
   [🔗 Repository](https://github.com/aruiz3122004/DjARC) · [🌐 Live Site](https://gradmix.arc03.online/)
+
 - **⚙ CoreNDT-Colombia** — *Corporate website for the company CoreNDT Colombia S.A.S., with built-in SEO. Created with Astro*  
-  [🔗 Repository](private) · [🌐 Live Site](https://corendtcolombia.com.co/)
+ · [🌐 Live Site](https://corendtcolombia.com.co/)
 
 - **🎮 RustBoy** — *Game Boy emulator, for the console released in 1989. Created with Rust. Project created to explore the capabilities of this programming language.*  
-  [🔗 Repository](https://github.com/aruiz3122004/GameBoy-Emulator) 
+  [🔗 Repository](https://github.com/aruiz3122004/GameBoy-Emulator)  · [🌐 Live Site](https://aruiz3122004.github.io/rustboy/)
 
 
 ### 🌐 Connect With Me
