@@ -2,7 +2,7 @@
 <h3 align="center">Systems Engineer | Fullstack Software Developer</h3>
 
 <p align="center">
-  <img src="./banner.jpg" alt="Andrés Ruiz - Software Developer" width="100%" />
+  <img src="./Linkedin_Banner_2026.jpeg" alt="Andrés Ruiz - Software Developer" width="100%" />
 </p>
 
 ---
@@ -17,45 +17,16 @@ Systems Engineer with a diploma in Software Technologies for Industry 4.0, focus
 
 ---
 
-### 🚀 Core Stack
-
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="120">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/svelte/svelte-original.svg" width="46" height="46" alt="SvelteKit" /><br />
-        <sub><b>SvelteKit</b></sub>
-      </td>
-      <td align="center" width="120">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original-wordmark.svg" width="46" height="46" alt="Go" /><br />
-        <sub><b>Go</b></sub>
-      </td>
-      <td align="center" width="120">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="46" height="46" alt="TypeScript" /><br />
-        <sub><b>TypeScript</b></sub>
-      </td>
-      <td align="center" width="120">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="46" height="46" alt="PostgreSQL" /><br />
-        <sub><b>PostgreSQL</b></sub>
-      </td>
-      <td align="center" width="120">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecloud/googlecloud-original.svg" width="46" height="46" alt="Google Cloud Platform" /><br />
-        <sub><b>Google Cloud</b></sub>
-      </td>
-    </tr>
-  </table>
-</div>
-
 > [!IMPORTANT]
-> **Current Architectural Focus:** I am currently building frontends with **SvelteKit** because it compiles away overhead and avoids unnecessary module bloat or Virtual DOM costs (unlike React + Next.js and heavier Node.js stacks), paired with backends written in **Go** or **Rust** for their exceptional speed, efficiency, and lightweight footprint.
+> **Current Architectural Focus:** I am currently focused on building scalable fullstack applications with **React** and **TypeScript** on the frontend, paired with high-performance backends in **Go**, **PostgreSQL** for reliable relational data, and **Google Cloud** for cloud infrastructure and deployment.
 
-#### 🛠️ Other Technologies I've Worked With
+### 🛠️ Other Technologies I've Worked With
 
 <sub>Beyond my core stack, I have also built projects and production solutions using the following technologies:</sub>
 
 <p align="center">
   <img src="https://cdn.simpleicons.org/astro/FF5D01" width="34" height="34" alt="Astro" title="Astro" />&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="34" height="34" alt="React" title="React" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/svelte/svelte-original.svg" width="34" height="34" alt="SvelteKit" title="SvelteKit" />&nbsp;&nbsp;&nbsp;&nbsp;
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/rust/FFFFFF" />
     <img src="https://cdn.simpleicons.org/rust/000000" width="34" height="34" alt="Rust" title="Rust" />
@@ -75,43 +46,43 @@ Systems Engineer with a diploma in Software Technologies for Industry 4.0, focus
 
 ### 📊 Technology Usage Across All Repositories
 
-<sub>Aggregated from all <b>32 project repositories</b> (17 public & 15 private, excluding this profile repo) — Updated as of <b>December 9, 2026</b>.</sub>
+<sub>Aggregated from all <b>33 project repositories</b> (16 public & 17 private, excluding this profile repo) — Updated as of <b>December 17, 2026</b>.</sub>
 
 #### 💻 Programming Languages (by codebase volume)
 
 | Language | Distribution | Share | Repos |
 | :--- | :--- | ---: | ---: |
-| **TypeScript** | `█████████████░░░░░░░` | **63.1%** | 15 |
-| **JavaScript** | `█░░░░░░░░░░░░░░░░░░░` | **6.1%** | 24 |
-| **CSS** | `█░░░░░░░░░░░░░░░░░░░` | **4.5%** | 26 |
-| **Rust** | `█░░░░░░░░░░░░░░░░░░░` | **4.4%** | 2 |
-| **HTML** | `█░░░░░░░░░░░░░░░░░░░` | **3.7%** | 26 |
-| **Go** | `█░░░░░░░░░░░░░░░░░░░` | **3.4%** | 1 |
-| **PLpgSQL** | `░░░░░░░░░░░░░░░░░░░░` | **2.4%** | 4 |
-| **Astro** | `░░░░░░░░░░░░░░░░░░░░` | **1.4%** | 2 |
-| **Python, Shell, PowerShell & Dockerfile** | `░░░░░░░░░░░░░░░░░░░░` | **0.3%** | 5 |
+| **TypeScript** | `█████████████░░░░░░░` | **62.9%** | 16 |
+| **Svelte** | `██░░░░░░░░░░░░░░░░░░` | **9.5%** | 3 |
+| **Rust** | `█░░░░░░░░░░░░░░░░░░░` | **7.0%** | 3 |
+| **Go** | `█░░░░░░░░░░░░░░░░░░░` | **5.1%** | 2 |
+| **JavaScript** | `█░░░░░░░░░░░░░░░░░░░` | **4.7%** | 23 |
+| **CSS** | `█░░░░░░░░░░░░░░░░░░░` | **3.9%** | 26 |
+| **HTML** | `█░░░░░░░░░░░░░░░░░░░` | **3.3%** | 26 |
+| **PLpgSQL** | `░░░░░░░░░░░░░░░░░░░░` | **2.1%** | 4 |
+| **Astro** | `░░░░░░░░░░░░░░░░░░░░` | **1.2%** | 1 |
+| **Python, PowerShell, Dockerfile & Shell** | `░░░░░░░░░░░░░░░░░░░░` | **0.2%** | 7 |
 
 #### 🧱 Frameworks, Databases & Cloud / DevOps (by project adoption)
 
 | Technology | Category | Adoption | Share | Repos |
 | :--- | :--- | :--- | ---: | ---: |
-| **Tailwind CSS** | Framework / UI | `██████░░░░░░░░░░░░░░` | **31.3%** | 10 / 32 |
-| **React** | Framework / UI | `█████░░░░░░░░░░░░░░░` | **25.0%** | 8 / 32 |
-| **Vite** | Build Tool | `█████░░░░░░░░░░░░░░░` | **25.0%** | 8 / 32 |
-| **PostgreSQL** *(incl. Supabase)* | Database | `█████░░░░░░░░░░░░░░░` | **25.0%** | 8 / 32 |
-| **Supabase** | BaaS / Database | `████░░░░░░░░░░░░░░░░` | **18.8%** | 6 / 32 |
-| **Cloudflare** | Cloud / Edge | `███░░░░░░░░░░░░░░░░░` | **15.6%** | 5 / 32 |
-| **Vercel** | Cloud / Hosting | `███░░░░░░░░░░░░░░░░░` | **15.6%** | 5 / 32 |
-| **SQLite** | Database | `███░░░░░░░░░░░░░░░░░` | **12.5%** | 4 / 32 |
-| **Docker** | Containers / DevOps | `██░░░░░░░░░░░░░░░░░░` | **9.4%** | 3 / 32 |
-| **Svelte / SvelteKit** | Framework | `██░░░░░░░░░░░░░░░░░░` | **9.4%** | 3 / 32 |
-| **Next.js** | Framework | `██░░░░░░░░░░░░░░░░░░` | **9.4%** | 3 / 32 |
-| **NestJS** | Framework | `██░░░░░░░░░░░░░░░░░░` | **9.4%** | 3 / 32 |
-| **Google Cloud** *(GCP & Firebase)* | Cloud | `█░░░░░░░░░░░░░░░░░░░` | **6.3%** | 2 / 32 |
-| **Astro** | Framework | `█░░░░░░░░░░░░░░░░░░░` | **6.3%** | 2 / 32 |
-| **Express** | Framework | `█░░░░░░░░░░░░░░░░░░░` | **6.3%** | 2 / 32 |
-| **Redis** | Database / Cache | `█░░░░░░░░░░░░░░░░░░░` | **6.3%** | 2 / 32 |
-| **FastAPI / Electron / MongoDB / MySQL** | Other | `█░░░░░░░░░░░░░░░░░░░` | **3.1%** | 1 / 32 ea. |
+| **Tailwind CSS** | Framework / UI | `███████░░░░░░░░░░░░░` | **33.3%** | 11 / 33 |
+| **Vite** | Build Tool | `███████░░░░░░░░░░░░░` | **33.3%** | 11 / 33 |
+| **React** | Framework / UI | `██████░░░░░░░░░░░░░░` | **30.3%** | 10 / 33 |
+| **PostgreSQL** *(incl. Supabase)* | Database | `█████░░░░░░░░░░░░░░░` | **24.2%** | 8 / 33 |
+| **Vercel** | Cloud / Hosting | `████░░░░░░░░░░░░░░░░` | **21.2%** | 7 / 33 |
+| **Supabase** | BaaS / Database | `████░░░░░░░░░░░░░░░░` | **18.2%** | 6 / 33 |
+| **SQLite** | Database | `██░░░░░░░░░░░░░░░░░░` | **12.1%** | 4 / 33 |
+| **Svelte / SvelteKit** | Framework | `██░░░░░░░░░░░░░░░░░░` | **9.1%** | 3 / 33 |
+| **Next.js** | Framework | `██░░░░░░░░░░░░░░░░░░` | **9.1%** | 3 / 33 |
+| **Docker** | Containers / DevOps | `██░░░░░░░░░░░░░░░░░░` | **9.1%** | 3 / 33 |
+| **Redis** | Database / Cache | `██░░░░░░░░░░░░░░░░░░` | **9.1%** | 3 / 33 |
+| **Cloudflare** | Cloud / Edge | `█░░░░░░░░░░░░░░░░░░░` | **6.1%** | 2 / 33 |
+| **NestJS** | Framework | `█░░░░░░░░░░░░░░░░░░░` | **6.1%** | 2 / 33 |
+| **Express** | Framework | `█░░░░░░░░░░░░░░░░░░░` | **6.1%** | 2 / 33 |
+| **Google Cloud** *(GCP & Firebase)* | Cloud | `█░░░░░░░░░░░░░░░░░░░` | **6.1%** | 2 / 33 |
+| **Astro / Electron / FastAPI / MySQL** | Other | `█░░░░░░░░░░░░░░░░░░░` | **3.0%** | 1 / 33 ea. |
 
 ---
 
